@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>ConsoleFlow</string>
+<key>CFBundleDisplayName</key><string>ConsoleFlow</string>
+<key>CFBundleIdentifier</key><string>local.consoleflow.capture</string>
+<key>CFBundleExecutable</key><string>ConsoleFlow</string>
+<key>CFBundleShortVersionString</key><string>0.4.0</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleIconFile</key><string>ConsoleFlow</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>LSMinimumSystemVersion</key><string>12.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>CFBundleLocalizations</key><array><string>zh-Hans</string><string>en</string></array>
+<key>NSHumanReadableCopyright</key><string>Copyright © 2026 ConsoleFlow contributors. MIT License.</string>
+<key>NSCameraUsageDescription</key><string>仅在开始采集时读取所选 USB 采集卡的游戏画面，供本机实时显示和增强。</string>
+<key>NSMicrophoneUsageDescription</key><string>仅在开启声音监听时读取所选采集卡的音频，在本机播放。</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>

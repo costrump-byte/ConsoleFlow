@@ -1,0 +1,2 @@
+"NSCameraUsageDescription" = "ConsoleFlow uses the selected capture device for local preview when you start capture.";
+"NSMicrophoneUsageDescription" = "ConsoleFlow plays audio from the selected capture device only when you turn on monitoring.";

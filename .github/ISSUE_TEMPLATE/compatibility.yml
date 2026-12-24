@@ -1,0 +1,47 @@
+name: 设备兼容性反馈 / Hardware compatibility
+description: Report a working combination or a capture, color, or performance issue.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        从“显示 → 导出兼容性报告”获取运行信息。提交前检查内容，请勿附序列号、个人路径、私密画面或账号信息。
+        Review the diagnostics before posting. Remove serial numbers, personal paths, private images and account information.
+  - type: dropdown
+    id: result
+    attributes:
+      label: 结果 / Result
+      options:
+        - 工作正常 / Working
+        - 无法识别或无画面 / Detection or no video
+        - 色彩或 HDR / Color or HDR
+        - 音频 / Audio
+        - 卡顿、延迟或补帧 / Pacing, latency or interpolation
+        - 崩溃 / Crash
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac 型号、系统与应用版本 / Mac, macOS and app version
+    validations:
+      required: true
+  - type: textarea
+    id: chain
+    attributes:
+      label: 输入设备、采集卡型号、连接方式与屏幕 / Source, card model, connection and display
+      description: Include signal resolution, refresh rate, HDR mode, USB speed, hub and selected format.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤和现象 / Steps, expected and observed result
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: 可选诊断信息 / Optional diagnostics
+      description: Run ConsoleFlow --diagnostics or use the export control in the Display tab. No media required.
+      render: text

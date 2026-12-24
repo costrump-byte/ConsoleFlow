@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+dist/
+*.xcuserstate
+xcuserdata/
+*.dSYM/
+*.xcarchive/
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.cer
+.env
+.env.*
+*.ips
+*.crash
+ConsoleFlow-compatibility*.txt

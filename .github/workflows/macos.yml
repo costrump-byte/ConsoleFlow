@@ -1,0 +1,32 @@
+name: Build and check macOS
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  universal:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Show toolchain
+        run: xcodebuild -version && xcrun swiftc --version
+      - name: Compile both architectures and verify the archive
+        run: Scripts/package.sh
+      - name: Check format negotiation and buffer conversions without a camera
+        run: Tests/verify.sh
+      - name: Retain local test builds for maintainers
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: ConsoleFlow-universal-test
+          if-no-files-found: error
+          path: |
+            dist/ConsoleFlow-*-macOS-universal.zip
+            dist/ConsoleFlow-*-macOS-universal.zip.sha256

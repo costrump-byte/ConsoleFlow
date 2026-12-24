@@ -1,0 +1,2 @@
+"NSCameraUsageDescription" = "仅在开始采集时读取所选采集卡的游戏画面，供本机实时显示和增强。";
+"NSMicrophoneUsageDescription" = "仅在开启声音监听时读取所选采集卡的音频，在本机播放。";
